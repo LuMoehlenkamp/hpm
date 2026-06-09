@@ -1,0 +1,4 @@
+apscheduler
+hyundai_kia_connect_api
+requests
+SQLAlchemy
